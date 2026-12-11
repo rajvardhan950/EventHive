@@ -30,7 +30,7 @@ const createAdmin = async () => {
 
         console.log(" Admin Created Successfully");
         console.log("Email:", admin.email);
-        console.log("Password: admin123");
+        //console.log("Password: admin123");
 
         process.exit();
     } catch (error) {
